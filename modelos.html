@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox='0 0 32 32'><path d='M16 29V15' stroke='%232f6b2f' stroke-width='2.4' stroke-linecap='round' fill='none'/><path d='M16 16c-1-6 2-11 9-12 1 7-3 12-9 12z' fill='%237cb342'/><path d='M16 20c-1-5-5-8-11-7 0 6 5 9 11 7z' fill='%232f6b2f'/><circle cx='23' cy='22' r='2.6' fill='%236a3d8f'/><circle cx='20' cy='25.5' r='2.6' fill='%236a3d8f'/><circle cx='25.5' cy='26' r='2.6' fill='%236a3d8f'/></svg>">
+<title>Modelos de site | Videira Web</title>
+<meta name="claude:search" content="Vitrine de modelos de site da Videira Web, organizada por tipo de negócio: beleza, comida caseira, serviços em casa, lojinhas, entregas, profissionais autônomos e carros. Cada modelo mostra o pacote, o estilo e uma miniatura, com botão para abrir e para pedir pelo WhatsApp. Dá para filtrar por pacote e pedir um modelo sob medida.">
+<meta name="description" content="Veja os modelos de site da Videira Web para salão de beleza, manicure, pizzaria, venda de gás, pet shop, clínica, loja de roupas e outros negócios. Ou peça um sob medida.">
+<style>
+  :root{
+    --cor-principal:#2f6b2f;--cor-folha:#7cb342;--cor-uva:#6a3d8f;--cor-destaque:#25a244;
+    --cor-escura:#1b2e1b;--cor-texto:#3d4a3d;--cor-fundo-suave:#f3f7ef;--raio:14px;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--cor-texto);line-height:1.6;background:#fff;overflow-x:clip}
+  a{color:inherit}
+  .container{max-width:1180px;margin:0 auto;padding:0 max(16px,4vw)}
+  h1,h2,h3{color:var(--cor-escura);line-height:1.15}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;text-align:center;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+  .btn-whats{background:var(--cor-destaque);color:#fff}
+  .btn-sec{border:2px solid var(--cor-principal);color:var(--cor-principal);background:#fff}
+  header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e2e8f0;z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+  .logo{font-weight:800;font-size:1.3rem;color:var(--cor-escura);text-decoration:none;display:flex;align-items:center;gap:8px}
+  .logo span{color:var(--cor-principal)}
+  .folha{width:34px;height:34px}
+  .nav ul{display:flex;gap:22px;list-style:none}
+  .nav ul a{text-decoration:none;font-weight:500}
+  @media(max-width:760px){.nav ul{display:none}}
+  .topo{background:linear-gradient(135deg,#eef6e6,#f7f3fb);padding:56px 0 40px}
+  .topo h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:12px}
+  .topo p{font-size:1.15rem;max-width:40em;margin-bottom:22px}
+  .ramos{display:flex;flex-wrap:wrap;gap:8px}
+  .ramo{font:600 15px system-ui,sans-serif;padding:10px 16px;min-height:44px;border-radius:999px;border:2px solid var(--cor-principal);background:#fff;color:var(--cor-principal);cursor:pointer}
+  .ramo[aria-pressed=true]{background:var(--cor-principal);color:#fff}
+  .ramo:focus-visible,.btn:focus-visible{outline:3px solid var(--cor-uva);outline-offset:2px}
+  .familias{display:flex;gap:8px;margin-bottom:16px;padding-bottom:4px}
+  .familias a{flex:none;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid #d6e2cc}
+  .familias a:hover{border-color:var(--cor-principal);color:var(--cor-principal)}
+  .scroll{overflow-x:auto}
+  .obs{font-size:.95rem;margin-top:14px;color:#5b6b5b}
+  .ramos .ramo{border-color:var(--cor-uva);color:var(--cor-uva)}
+  .ramos .ramo[aria-pressed=true]{background:var(--cor-uva);color:#fff}
+  .pacote{padding:52px 0;border-top:1px solid #e2e8f0}
+  .pacote:nth-child(even){background:var(--cor-fundo-suave)}
+  .cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:24px}
+  .cab h2{font-size:clamp(1.6rem,4vw,2.2rem)}
+  .cab p{max-width:40em}
+  .serve{font-size:.95rem;color:#5b6b5b}
+  .preco{font-weight:700;color:var(--cor-uva);white-space:nowrap}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+  .md{background:#fff;border:1px solid #e2e8f0;border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+  .md[hidden]{display:none}
+  .mini{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef2ea;border-bottom:1px solid #e2e8f0}
+  .mini iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--s,.25));pointer-events:none}
+  .md-txt{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:.85rem;font-weight:700;color:var(--cor-uva);background:#f3edf8;padding:3px 10px;border-radius:999px}
+  .tag.pc{color:var(--cor-principal);background:#eaf3e2}
+  .md h3{font-size:1.2rem}
+  .md p{flex:1}
+  .acoes{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+  .acoes .btn{flex:1 1 130px;padding:11px 16px}
+  .vazio{padding:18px;background:#fff;border:1px dashed #cbd5c0;border-radius:var(--raio)}
+  .medida{background:var(--cor-escura);color:#dfe9d6;padding:64px 0}
+  .medida .container{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:center}
+  @media(max-width:820px){.medida .container{grid-template-columns:1fr}}
+  .medida h2{color:#fff;font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:12px}
+  .outros{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .outros span{background:rgba(255,255,255,.1);padding:6px 12px;border-radius:999px;font-size:.95rem}
+  footer{background:#020617;color:#94a3b8;padding:28px 0;font-size:.9rem;text-align:center}
+  .flutuante{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--cor-destaque);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:20}
+  .flutuante svg{width:30px;height:30px;fill:#fff}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo"><svg class="folha" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V15" stroke="#2f6b2f" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M16 16c-1-6 2-11 9-12 1 7-3 12-9 12z" fill="#7cb342"/><path d="M16 20c-1-5-5-8-11-7 0 6 5 9 11 7z" fill="#2f6b2f"/><circle cx="23" cy="22" r="2.6" fill="#6a3d8f"/><circle cx="20" cy="25.5" r="2.6" fill="#6a3d8f"/><circle cx="25.5" cy="26" r="2.6" fill="#6a3d8f"/></svg><span style="color:var(--cor-escura)">Videira</span><span>Web</span></a>
+    <ul>
+      <li><a href="index.html#pacotes">Pacotes</a></li>
+      <li><a href="#sob-medida">Sob medida</a></li>
+    </ul>
+    <a class="btn btn-sec" style="padding:8px 16px" href="index.html">← Voltar ao site</a>
+  </div>
+</header>
+
+<section class="topo">
+  <div class="container">
+    <h1>Escolha o modelo do seu site</h1>
+    <p>Separamos modelos prontos por tipo de negócio. Abra, navegue como se fosse o seu cliente e, se gostar, toque em "Quero esse modelo". Cores, fotos e textos são trocados pelos do seu negócio.</p>
+    <nav class="familias scroll" aria-label="Tipos de negócio" id="familias"></nav>
+    <div class="ramos" id="pacotes" role="group" aria-label="Filtrar por pacote">
+      <button type="button" class="ramo" aria-pressed="true" data-p="">Todos os pacotes</button>
+      <button type="button" class="ramo" aria-pressed="false" data-p="pagina-unica">Página Única · R$ 299</button>
+      <button type="button" class="ramo" aria-pressed="false" data-p="site-institucional">Site Institucional · R$ 449</button>
+      <button type="button" class="ramo" aria-pressed="false" data-p="catalogo-loja">Catálogo/Loja · R$ 899</button>
+    </div>
+    <p class="obs">Preços "a partir de". Página Única: uma página completa. Site Institucional: até 5 páginas. Catálogo/Loja: produtos com pedido pelo WhatsApp.</p>
+  </div>
+</section>
+
+<div id="cardapio"></div>
+
+<section class="medida" id="sob-medida">
+  <div class="container">
+    <div>
+      <h2>Não achou o seu ramo? A gente cria do seu jeito.</h2>
+      <p>Os modelos são só um ponto de partida. Se você já imagina o seu site de outra forma, ou o seu negócio não aparece aqui, desenhamos um modelo novo junto com você.</p>
+      <div class="outros"><span>Imobiliária</span><span>Escola e reforço</span><span>Igreja</span><span>Food truck</span><span>Academia</span><span>Eventos e festas</span><span>Turismo e pousada</span><span>Associações</span></div>
+    </div>
+    <div><a class="btn btn-whats" href="https://wa.me/NUMERO?text=Ol%C3%A1!%20Quero%20um%20site%20sob%20medida%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero um modelo sob medida</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p><strong>Videira Web</strong> • Sites que fazem o seu negócio florescer • Campo Grande - MS • contato@videiraweb.com.br</p>
+    <p>Os modelos usam negócios, endereços e preços fictícios, só para mostrar o estilo.</p>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/NUMERO?text=Ol%C3%A1!" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1 1.1-3.9-.3-.4C5.8 20 5.3 18 5.3 16 5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.6 16 26.6z"/></svg>
+</a>
+
+<script>
+{
+  /* ====== WHATSAPP DA EMPRESA (55 + DDD + número, só dígitos) ====== */
+  const WHATSAPP = "5567996226553";
+
+  /* ====== TIPOS DE NEGÓCIO (famílias) ====== */
+  const FAMILIAS = [
+    { id: "beleza", nome: "Beleza", serve: "Salão, manicure, barbearia, sobrancelha e cílios." },
+    { id: "comida-caseira", nome: "Comida caseira", serve: "Bolos e doces, marmitas, salgados, açaí, pizzaria e lanches." },
+    { id: "servicos-em-casa", nome: "Serviços em casa", serve: "Eletricista, encanador, pedreiro, diarista e montador de móveis." },
+    { id: "lojinhas", nome: "Lojinhas", serve: "Roupas, pet shop, artesanato, cosméticos e revendedoras." },
+    { id: "entregas", nome: "Entregas", serve: "Gás de cozinha e água mineral." },
+    { id: "autonomos", nome: "Profissionais autônomos", serve: "Professor particular, personal trainer, fotógrafo, costureira, consultórios e escritórios." },
+    { id: "carros", nome: "Carros", serve: "Lava-jato, estética automotiva e mecânico." }
+  ];
+
+  /* ====== MODELOS: para incluir um novo, copie uma linha e mude ====== */
+  const MODELOS = [
+    { fam: "beleza", pacote: "pagina-unica", arq: "salao-de-beleza", tipo: "Salão de beleza", estilo: "Elegante", txt: "Serviços com preços, horários e botão de agendar." },
+    { fam: "beleza", pacote: "pagina-unica", arq: "manicure", tipo: "Manicure e nail designer", estilo: "Delicado", txt: "Serviços, cartela de cores e horários da semana." },
+    { fam: "comida-caseira", pacote: "pagina-unica", arq: "pizzaria", tipo: "Pizzaria, lanches e marmitas", estilo: "Colorido", txt: "Cardápio em destaque e pedido pelo WhatsApp." },
+    { fam: "comida-caseira", pacote: "catalogo-loja", arq: "confeitaria", tipo: "Bolos, doces e salgados", estilo: "Elegante", txt: "Cardápio com encomenda que soma o total e vai pelo WhatsApp." },
+    { fam: "servicos-em-casa", pacote: "pagina-unica", arq: "servicos-em-casa", tipo: "Eletricista, encanador e montador", estilo: "Confiável", txt: "Serviços, como funciona o orçamento e WhatsApp em destaque." },
+    { fam: "lojinhas", pacote: "catalogo-loja", arq: "loja-de-roupas", tipo: "Loja de roupas e revendedoras", estilo: "Colorido", txt: "Vitrine com filtro, pedido com total e envio pelo WhatsApp." },
+    { fam: "lojinhas", pacote: "catalogo-loja", arq: "decoracao-presentes", tipo: "Artesanato, decoração e presentes", estilo: "Minimalista", txt: "Produtos por categoria e pedido pronto para enviar." },
+    { fam: "lojinhas", pacote: "site-institucional", arq: "pet-shop", tipo: "Pet shop e banho e tosa", estilo: "Alegre", txt: "Serviços, galeria do espaço e agendamento." },
+    { fam: "entregas", pacote: "pagina-unica", arq: "gas-e-agua", tipo: "Gás de cozinha e água", estilo: "Direto", txt: "Preço do botijão e do galão, bairros e pedido rápido." },
+    { fam: "autonomos", pacote: "pagina-unica", arq: "pilates", tipo: "Personal, pilates e aulas", estilo: "Minimalista", txt: "Aulas, planos e aula experimental, como um cartão de visita." },
+    { fam: "autonomos", pacote: "site-institucional", arq: "clinica-odontologica", tipo: "Consultório e clínica", estilo: "Minimalista", txt: "Tratamentos, equipe e formulário de contato." },
+    { fam: "autonomos", pacote: "site-institucional", arq: "advocacia", tipo: "Escritório: advogado, contador, corretor", estilo: "Elegante", txt: "Áreas de atuação, equipe e contato." },
+    { fam: "carros", pacote: "pagina-unica", arq: "lava-jato", tipo: "Lava-jato e estética automotiva", estilo: "Esportivo", txt: "Tabela de preços, horários e agendamento." }
+  ];
+  const PACOTES = { "pagina-unica": "Página Única · R$ 299", "site-institucional": "Site Institucional · R$ 449", "catalogo-loja": "Catálogo/Loja · R$ 899" };
+  const NOMES = { "pagina-unica": "Página Única", "site-institucional": "Site Institucional", "catalogo-loja": "Catálogo/Loja" };
+  const zap = (t) => "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t);
+
+  document.getElementById("familias").innerHTML = FAMILIAS.map((f) => `<a href="#${f.id}">${f.nome}</a>`).join("");
+  document.getElementById("cardapio").innerHTML = FAMILIAS.map((f) => `
+    <section class="pacote" id="${f.id}">
+      <div class="container">
+        <div class="cab"><div><h2>${f.nome}</h2><p class="serve">Serve para: ${f.serve}</p></div></div>
+        <div class="grade">${MODELOS.filter((m) => m.fam === f.id).map((m) => `
+          <article class="md" data-pacote="${m.pacote}">
+            <a class="mini" href="modelos/${m.arq}.html" tabindex="-1" aria-hidden="true"><iframe src="modelos/${m.arq}.html#miniatura" loading="lazy" title="Miniatura" tabindex="-1"></iframe></a>
+            <div class="md-txt">
+              <div class="tags"><span class="tag pc">${PACOTES[m.pacote]}</span><span class="tag">Estilo ${m.estilo}</span></div>
+              <h3>${m.tipo}</h3>
+              <p>${m.txt}</p>
+              <div class="acoes">
+                <a class="btn btn-sec" href="modelos/${m.arq}.html">Ver modelo</a>
+                <a class="btn btn-whats" href="${zap("Olá! Vi no site da Videira Web e quero o modelo " + m.tipo + " (" + NOMES[m.pacote] + ").")}" target="_blank" rel="noopener">Quero esse modelo</a>
+              </div>
+            </div>
+          </article>`).join("")}
+          <p class="vazio" hidden>Ainda não temos modelo deste tipo de negócio neste pacote. <a href="#sob-medida">Criamos um sob medida.</a></p>
+        </div>
+      </div>
+    </section>`).join("");
+
+  /* Miniaturas: ajusta o tamanho ao cartão */
+  const ajusta = new ResizeObserver((es) => { for (const e of es) e.target.style.setProperty("--s", e.contentRect.width / 1280); });
+  for (const m of document.querySelectorAll(".mini")) ajusta.observe(m);
+
+  /* Filtro por pacote */
+  const pac = document.getElementById("pacotes");
+  pac.addEventListener("click", (e) => {
+    const b = e.target.closest(".ramo");
+    if (!b) return;
+    for (const x of pac.children) x.setAttribute("aria-pressed", x === b);
+    for (const g of document.querySelectorAll(".grade")) {
+      let n = 0;
+      for (const c of g.querySelectorAll(".md")) { c.hidden = !!b.dataset.p && c.dataset.pacote !== b.dataset.p; if (!c.hidden) n++; }
+      g.querySelector(".vazio").hidden = n > 0;
+    }
+  });
+
+  /* Ao abrir com #beleza etc., rola até o tipo de negócio */
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+
+  for (const a of document.querySelectorAll('a[href^="https://wa.me/NUMERO"]')) a.href = a.href.replace("NUMERO", WHATSAPP);
+}
+</script>
+</body>
+</html>

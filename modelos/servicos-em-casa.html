@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resolve Já reparos</title>
+<meta name="claude:search" content="Modelo de demonstração de site de uma página no estilo confiável, para um prestador fictício de serviços em casa, como eletricista, encanador e montador de móveis. Mostra serviços, como funciona o orçamento, bairros e botão de WhatsApp. Verde petróleo e amarelo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{color-scheme:light;--pet:#0f5c56;--pet2:#e6f2f0;--amar:#facc15;--tinta:#13211f}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--tinta);font:500 17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.03}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 max(16px,4vw)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.logo{font-weight:800;font-size:1.5rem;text-decoration:none;color:var(--pet)}
+.logo span{background:var(--amar);color:var(--tinta);padding:0 6px;border-radius:4px}
+nav ul{display:flex;gap:24px;list-style:none;font-weight:700}
+nav ul a{text-decoration:none}
+@media(max-width:760px){nav ul{display:none}}
+.btn{display:inline-block;padding:15px 26px;border-radius:8px;background:var(--amar);color:var(--tinta);text-decoration:none;font-weight:800;font-size:1.05rem}
+.btn.p{background:var(--pet);color:#fff}
+.hero{background:var(--pet);color:#fff}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:center;padding-block:48px}
+.hero h1{font-size:clamp(2.5rem,6.5vw,4.2rem);margin-bottom:14px}
+.hero p{font-size:1.2rem;margin-bottom:26px;max-width:30em;color:#d3ebe7}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.sel span{background:rgba(255,255,255,.14);padding:5px 12px;border-radius:999px;font-weight:700;font-size:.95rem}
+.hero svg{width:100%;height:auto}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}.hero svg{max-width:340px;margin:0 auto;display:block}}
+section{padding:64px 0}
+h2{font-size:clamp(2rem,5vw,2.8rem);margin-bottom:8px}
+.sub{margin-bottom:30px;color:#4c5f5c}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.sv{background:var(--pet2);border-radius:14px;padding:22px}
+.sv h3{font-size:1.45rem;color:var(--pet)}
+.sv p{margin:4px 0 10px}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:n}
+.ps{border-left:6px solid var(--amar);padding:6px 0 6px 18px}
+.ps h3{font-size:1.4rem}
+.ps h3::before{counter-increment:n;content:counter(n) ". ";color:var(--pet)}
+.cont{background:var(--amar)}
+.cont .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;align-items:center}
+footer{background:var(--tinta);color:#9db4b0;text-align:center;padding:24px 16px;font-size:.95rem}
+.flut{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25a244;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.flut svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<div class="vw-bar"><span><b>Modelo de demonstração</b> · Página Única, estilo Confiável · negócio fictício</span><span class="vw-acts"><a href="../modelos.html#servicos-em-casa">← Ver todos os modelos</a><a class="vw-q" data-modelo="Serviços em casa (Página Única)" href="https://wa.me/5567996226553" target="_blank" rel="noopener">Quero esse modelo</a></span></div>
+
+<header class="w"><nav><a class="logo" href="#">Resolve <span>Já</span></a><ul><li><a href="#servicos">Serviços</a></li><li><a href="#como">Como funciona</a></li><li><a href="#contato">Contato</a></li></ul><a class="btn p" href="#" data-demo style="padding:10px 18px">Orçamento</a></nav></header>
+
+<section class="hero" style="padding:0">
+  <div class="w">
+    <div>
+      <div class="sel"><span>Eletricista</span><span>Encanador</span><span>Montagem de móveis</span></div>
+      <h1>Pequenos reparos na sua casa, sem dor de cabeça</h1>
+      <p>Mande uma foto do problema pelo WhatsApp e receba o orçamento no mesmo dia. Atendo em toda Campo Grande.</p>
+      <a class="btn" href="#" data-demo>Pedir orçamento grátis</a>
+    </div>
+    <svg viewBox="0 0 360 300" role="img" aria-label="Caixa de ferramentas com chave inglesa">
+      <ellipse cx="180" cy="278" rx="150" ry="12" fill="#0a403c"/>
+      <path d="M130 120v-26a12 12 0 0 1 12-12h76a12 12 0 0 1 12 12v26" stroke="#13211f" stroke-width="14" fill="none"/>
+      <rect x="50" y="120" width="260" height="150" rx="14" fill="#facc15"/>
+      <rect x="50" y="120" width="260" height="40" rx="14" fill="#eab308"/>
+      <rect x="160" y="150" width="40" height="22" rx="4" fill="#13211f"/>
+      <g transform="rotate(-35 250 90)"><rect x="200" y="80" width="110" height="20" rx="10" fill="#c7d2d0"/><path d="M300 68a24 24 0 1 1 0 44l-8-12h14v-20h-14z" fill="#c7d2d0"/></g>
+      <g transform="rotate(30 100 90)"><rect x="60" y="82" width="70" height="16" rx="4" fill="#13211f"/><rect x="126" y="86" width="60" height="8" fill="#c7d2d0"/></g>
+    </svg>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="w">
+    <h2>O que eu resolvo</h2>
+    <p class="sub">Lista de exemplo. No seu site entram os seus serviços.</p>
+    <div class="serv">
+      <div class="sv"><h3>Elétrica</h3><p>Tomadas, chuveiro, disjuntor e iluminação.</p></div>
+      <div class="sv"><h3>Hidráulica</h3><p>Vazamentos, torneiras, caixa acoplada e desentupimento.</p></div>
+      <div class="sv"><h3>Montagem</h3><p>Guarda-roupa, cozinha, painel de TV e prateleiras.</p></div>
+      <div class="sv"><h3>Instalações</h3><p>Ventilador de teto, suporte de TV e varal.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="como" style="background:var(--pet2)">
+  <div class="w">
+    <h2>Como funciona</h2>
+    <p class="sub">Simples e combinado antes, sem surpresa no preço.</p>
+    <div class="passos">
+      <div class="ps"><h3>Você manda a foto</h3><p>Pelo WhatsApp, com o seu bairro.</p></div>
+      <div class="ps"><h3>Eu passo o orçamento</h3><p>Valor fechado e dia da visita.</p></div>
+      <div class="ps"><h3>Serviço feito</h3><p>Com garantia e local limpo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="cont">
+  <div class="w">
+    <div><h2>Atendo toda Campo Grande</h2><p>Segunda a sábado, 7h às 18h · (67) 9 0000-0000</p></div>
+    <div><a class="btn p" href="#" data-demo>Chamar no WhatsApp</a></div>
+  </div>
+</section>
+
+<footer>Resolve Já · Site de exemplo feito pela Videira Web</footer>
+<a class="flut" href="#" data-demo aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1 1.1-3.9-.3-.4C5.8 20 5.3 18 5.3 16 5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.6 16 26.6z"/></svg></a>
+<script src="demo.js"></script>
+</body>
+</html>

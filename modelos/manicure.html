@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unhas da Bia manicure</title>
+<meta name="claude:search" content="Modelo de demonstração de site de uma página no estilo delicado, para uma manicure fictícia. Mostra serviços com preços, cartela de cores, horários e botão de agendar. Tons pastel de lilás e rosa.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{color-scheme:light;--lilas:#efe6ff;--roxo:#7b4fd6;--rosa:#ff8fb1;--tinta:#2b2340}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:#fff;color:var(--tinta);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Quicksand,system-ui,sans-serif;font-weight:700;line-height:1.08}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 max(16px,4vw)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.logo{font-family:Quicksand,sans-serif;font-weight:700;font-size:1.45rem;color:var(--roxo);text-decoration:none}
+nav ul{display:flex;gap:24px;list-style:none}
+nav ul a{text-decoration:none}
+@media(max-width:760px){nav ul{display:none}}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;background:var(--roxo);color:#fff;text-decoration:none;font-weight:700}
+.btn.rosa{background:var(--rosa);color:var(--tinta)}
+.hero{background:var(--lilas)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:56px}
+.hero h1{font-size:clamp(2.3rem,6vw,3.6rem);margin-bottom:16px}
+.hero p{font-size:1.15rem;margin-bottom:26px;max-width:30em}
+.hero svg{width:100%;height:auto}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}.hero svg{max-width:340px;margin:0 auto;display:block}}
+section{padding:68px 0}
+h2{font-size:clamp(1.8rem,4.5vw,2.6rem);margin-bottom:8px}
+.sub{margin-bottom:30px;max-width:34em;color:#5d5470}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.sv{background:#fff;border:2px solid var(--lilas);border-radius:24px;padding:24px}
+.sv h3{font-size:1.25rem}
+.sv p{color:#5d5470;margin:4px 0 12px}
+.sv b{color:var(--roxo);font-size:1.3rem}
+.cores{background:#fff7fa}
+.cartela{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:14px}
+.cor{text-align:center;font-weight:700;font-size:.95rem}
+.cor i{display:block;height:110px;border-radius:55px 55px 18px 18px;margin-bottom:8px;box-shadow:inset 0 -14px 0 rgba(0,0,0,.08)}
+.agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;align-items:start}
+.dias div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #d9cdf2}
+footer{background:var(--tinta);color:#d7cfea;text-align:center;padding:26px 16px;font-size:.95rem}
+.flut{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25a244;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.flut svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<div class="vw-bar"><span><b>Modelo de demonstração</b> · Página Única, estilo Delicado · negócio fictício</span><span class="vw-acts"><a href="../modelos.html#beleza">← Ver todos os modelos</a><a class="vw-q" data-modelo="Manicure (Página Única)" href="https://wa.me/5567996226553" target="_blank" rel="noopener">Quero esse modelo</a></span></div>
+
+<header class="w"><nav><a class="logo" href="#">Unhas da Bia</a><ul><li><a href="#servicos">Serviços</a></li><li><a href="#cores">Cores</a></li><li><a href="#agenda">Horários</a></li></ul><a class="btn" href="#" data-demo>Agendar</a></nav></header>
+
+<section class="hero" style="padding:0">
+  <div class="w">
+    <div>
+      <h1>Unhas lindas, feitas com carinho e sem pressa</h1>
+      <p>Manicure, pedicure e alongamento em gel no meu espaço, com material esterilizado e hora marcada.</p>
+      <a class="btn" href="#" data-demo>Agendar pelo WhatsApp</a>
+    </div>
+    <svg viewBox="0 0 360 320" role="img" aria-label="Vidros de esmalte">
+      <ellipse cx="180" cy="292" rx="150" ry="16" fill="#d9cdf2"/>
+      <g><rect x="70" y="40" width="40" height="90" rx="8" fill="#2b2340"/><path d="M50 130h80l10 20v110a24 24 0 0 1-24 24H64a24 24 0 0 1-24-24V150z" fill="#ff8fb1"/><path d="M58 160v90" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".5"/></g>
+      <g><rect x="160" y="20" width="44" height="100" rx="8" fill="#2b2340"/><path d="M138 120h88l12 22v124a26 26 0 0 1-26 26h-60a26 26 0 0 1-26-26V142z" fill="#7b4fd6"/><path d="M148 152v100" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".4"/></g>
+      <g><rect x="252" y="60" width="38" height="84" rx="8" fill="#2b2340"/><path d="M234 144h74l10 18v98a22 22 0 0 1-22 22h-50a22 22 0 0 1-22-22V162z" fill="#c9b6ff"/><path d="M242 172v80" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".5"/></g>
+    </svg>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="w">
+    <h2>Serviços</h2>
+    <p class="sub">Valores de exemplo. No seu site entram os seus.</p>
+    <div class="serv">
+      <div class="sv"><h3>Mão</h3><p>Cutilagem e esmaltação</p><b>R$ 30</b></div>
+      <div class="sv"><h3>Pé e mão</h3><p>O combo mais pedido</p><b>R$ 55</b></div>
+      <div class="sv"><h3>Alongamento em gel</h3><p>Formato à sua escolha</p><b>R$ 140</b></div>
+      <div class="sv"><h3>Blindagem</h3><p>Unha natural mais resistente</p><b>R$ 70</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="cores" class="cores">
+  <div class="w">
+    <h2>Cores da semana</h2>
+    <p class="sub">Escolha antes de chegar e já me mande no WhatsApp.</p>
+    <div class="cartela">
+      <div class="cor"><i style="background:#ff8fb1"></i>Rosa chiclete</div>
+      <div class="cor"><i style="background:#b0122d"></i>Vermelho clássico</div>
+      <div class="cor"><i style="background:#c9b6ff"></i>Lavanda</div>
+      <div class="cor"><i style="background:#f3d6c6"></i>Nude</div>
+      <div class="cor"><i style="background:#2b2340"></i>Berinjela</div>
+      <div class="cor"><i style="background:#9be3c8"></i>Menta</div>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="w agenda">
+    <div><h2>Horários</h2><div class="dias"><div><span>Terça a sexta</span><b>9h às 19h</b></div><div><span>Sábado</span><b>8h às 16h</b></div><div><span>Domingo e segunda</span><b>Fechado</b></div></div></div>
+    <div><h2>Onde fica</h2><p>Rua Exemplo, 321, Bairro Exemplo, Campo Grande, MS<br>(67) 9 0000-0000</p><p style="margin-top:20px"><a class="btn rosa" href="#" data-demo>Ver no mapa</a></p></div>
+  </div>
+</section>
+
+<footer>Unhas da Bia · Site de exemplo feito pela Videira Web</footer>
+<a class="flut" href="#" data-demo aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1 1.1-3.9-.3-.4C5.8 20 5.3 18 5.3 16 5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.6 16 26.6z"/></svg></a>
+<script src="demo.js"></script>
+</body>
+</html>

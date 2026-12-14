@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estúdio Ipê pilates</title>
+<meta name="claude:search" content="Modelo de demonstração de site de uma página no estilo minimalista, para um estúdio de pilates fictício. Mostra aulas, planos com preços e contato. Fundo branco, letras pretas grandes e um amarelo de ipê como destaque.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{color-scheme:light;--tinta:#111;--cinza:#6b6b6b;--ipe:#f2c100;--linha:#e6e6e6}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:#fff;color:var(--tinta);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 max(16px,4vw)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.logo{font-weight:700;font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--ipe);display:block}
+nav ul{display:flex;gap:28px;list-style:none;color:var(--cinza)}
+nav ul a{text-decoration:none}
+@media(max-width:760px){nav ul{display:none}}
+.btn{display:inline-block;padding:14px 26px;border:1.5px solid var(--tinta);color:var(--tinta);text-decoration:none;font-weight:500}
+.btn.ch{background:var(--tinta);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end;padding:56px 0 72px;border-bottom:1px solid var(--linha)}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);margin-bottom:22px}
+.hero p{color:var(--cinza);font-size:1.15rem;margin-bottom:30px;max-width:28em}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{width:100%;height:auto}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero svg{max-width:340px}}
+section{padding:72px 0;border-bottom:1px solid var(--linha)}
+.cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+@media(max-width:760px){.cab{grid-template-columns:1fr}}
+h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+.aulas div{display:flex;justify-content:space-between;gap:16px;padding:20px 0;border-top:1px solid var(--linha)}
+.aulas div:first-child{border-top:0;padding-top:0}
+.aulas h3{font-size:1.25rem;font-weight:500}
+.aulas span{color:var(--cinza);text-align:right}
+.planos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.pl{border:1px solid var(--linha);padding:28px}
+.pl.dest{border-color:var(--tinta)}
+.pl p{color:var(--cinza)}
+.pl strong{display:block;font-size:2.2rem;margin:10px 0 4px}
+.pl.dest strong{box-shadow:inset 0 -12px 0 var(--ipe);display:inline-block}
+.contato p{color:var(--cinza)}
+footer{padding:28px 0;color:var(--cinza);font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="vw-bar"><span><b>Modelo de demonstração</b> · Página Única, estilo Minimalista · negócio fictício</span><span class="vw-acts"><a href="../modelos.html#autonomos">← Ver todos os modelos</a><a class="vw-q" data-modelo="Pilates e saúde (Página Única)" href="https://wa.me/5567996226553" target="_blank" rel="noopener">Quero esse modelo</a></span></div>
+
+<div class="w">
+<header><nav><a class="logo" href="#"><i></i>Estúdio Ipê</a><ul><li><a href="#aulas">Aulas</a></li><li><a href="#planos">Planos</a></li><li><a href="#contato">Contato</a></li></ul><a class="btn" href="#" data-demo>Aula experimental</a></nav></header>
+
+<div class="hero">
+  <div>
+    <h1>Pilates em turmas pequenas</h1>
+    <p>No máximo quatro alunos por horário, com instrutora acompanhando cada movimento. Primeira aula gratuita.</p>
+    <div class="acoes"><a class="btn ch" href="#" data-demo>Marcar aula grátis</a><a class="btn" href="#planos">Ver planos</a></div>
+  </div>
+  <svg viewBox="0 0 360 320" role="img" aria-label="Flor de ipê amarela">
+    <circle cx="200" cy="140" r="120" fill="#f7f7f5"/>
+    <path d="M120 300c30-60 60-110 110-150" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M170 220c-30-10-50 0-60 16 26 8 46 4 60-16z" fill="#111"/>
+    <g fill="#f2c100">
+      <ellipse cx="230" cy="106" rx="26" ry="44" transform="rotate(-20 230 106)"/>
+      <ellipse cx="270" cy="140" rx="26" ry="44" transform="rotate(60 270 140)"/>
+      <ellipse cx="250" cy="186" rx="26" ry="44" transform="rotate(130 250 186)"/>
+      <ellipse cx="200" cy="182" rx="26" ry="44" transform="rotate(-150 200 182)"/>
+      <ellipse cx="190" cy="132" rx="26" ry="44" transform="rotate(-80 190 132)"/>
+    </g>
+    <circle cx="230" cy="150" r="14" fill="#c99a00"/>
+  </svg>
+</div>
+
+<section id="aulas">
+  <div class="cab">
+    <h2>Aulas</h2>
+    <div class="aulas">
+      <div><h3>Pilates no aparelho</h3><span>50 minutos</span></div>
+      <div><h3>Pilates solo</h3><span>45 minutos</span></div>
+      <div><h3>Alongamento e postura</h3><span>40 minutos</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="planos">
+  <div class="cab">
+    <h2>Planos</h2>
+    <div class="planos">
+      <div class="pl"><p>1 vez por semana</p><strong>R$ 220</strong><p>por mês</p></div>
+      <div class="pl dest"><p>2 vezes por semana</p><strong>R$ 380</strong><p>por mês</p></div>
+      <div class="pl"><p>3 vezes por semana</p><strong>R$ 490</strong><p>por mês</p></div>
+    </div>
+  </div>
+  <p style="color:var(--cinza);margin-top:20px;font-size:.95rem">Valores de exemplo.</p>
+</section>
+
+<section id="contato" class="contato">
+  <div class="cab">
+    <h2>Contato</h2>
+    <div><p>Rua Exemplo, 789, Jardim Exemplo, Campo Grande, MS<br>Segunda a sexta, 6h às 21h · (67) 9 0000-0000</p><p style="margin-top:20px"><a class="btn ch" href="#" data-demo>Falar no WhatsApp</a></p></div>
+  </div>
+</section>
+
+<footer>Estúdio Ipê · Site de exemplo feito pela Videira Web</footer>
+</div>
+<script src="demo.js"></script>
+</body>
+</html>

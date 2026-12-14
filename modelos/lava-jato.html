@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brilho Total lava-jato</title>
+<meta name="claude:search" content="Modelo de demonstração de site de uma página no estilo esportivo, para um lava-jato e estética automotiva fictícios. Mostra tabela de preços por serviço, horários e botão de agendar pelo WhatsApp. Fundo escuro com azul elétrico e um carro desenhado.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{color-scheme:dark;--fundo:#0b0f19;--card:#151b2b;--azul:#00b4ff;--branco:#f1f5ff;--cinza:#9aa6c0}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--fundo);color:var(--branco);font:500 17px/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.02}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 max(16px,4vw)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.logo{font-weight:800;font-size:1.5rem;text-decoration:none;font-style:italic}
+.logo span{color:var(--azul)}
+nav ul{display:flex;gap:24px;list-style:none;color:var(--cinza)}
+nav ul a{text-decoration:none}
+@media(max-width:760px){nav ul{display:none}}
+.btn{display:inline-block;padding:15px 28px;border-radius:6px;background:var(--azul);color:#04121c;text-decoration:none;font-weight:800}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;padding-block:40px 64px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);margin-bottom:14px;font-style:italic}
+.hero h1 span{color:var(--azul)}
+.hero p{font-size:1.2rem;margin-bottom:26px;max-width:28em;color:var(--cinza)}
+.hero svg{width:100%;height:auto}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}}
+section{padding:64px 0}
+h2{font-size:clamp(2rem,5vw,2.8rem);margin-bottom:8px;font-style:italic}
+.sub{margin-bottom:28px;color:var(--cinza)}
+.tab{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.it{background:var(--card);border-radius:12px;padding:22px;border-top:4px solid var(--azul)}
+.it h3{font-size:1.35rem}
+.it p{color:var(--cinza);margin:4px 0 12px}
+.it b{font-size:1.8rem;color:var(--azul)}
+.hor{background:var(--azul);color:#04121c}
+.hor .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.hor h3{font-size:1.8rem;font-style:italic}
+footer{color:var(--cinza);text-align:center;padding:26px 16px;font-size:.95rem;border-top:1px solid #1f2740}
+.flut{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25a244;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.flut svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<div class="vw-bar"><span><b>Modelo de demonstração</b> · Página Única, estilo Esportivo · negócio fictício</span><span class="vw-acts"><a href="../modelos.html#carros">← Ver todos os modelos</a><a class="vw-q" data-modelo="Lava-jato e estética automotiva (Página Única)" href="https://wa.me/5567996226553" target="_blank" rel="noopener">Quero esse modelo</a></span></div>
+
+<header class="w"><nav><a class="logo" href="#">Brilho<span>Total</span></a><ul><li><a href="#precos">Preços</a></li><li><a href="#horarios">Horários</a></li></ul><a class="btn" href="#" data-demo style="padding:10px 18px">Agendar</a></nav></header>
+
+<section class="hero" style="padding:0">
+  <div class="w">
+    <div>
+      <h1>Seu carro <span>brilhando</span> de novo</h1>
+      <p>Lavagem, higienização e polimento com hora marcada. Você agenda pelo WhatsApp e não pega fila.</p>
+      <a class="btn" href="#" data-demo>Agendar lavagem</a>
+    </div>
+    <svg viewBox="0 0 520 300" role="img" aria-label="Carro com bolhas de sabão">
+      <ellipse cx="260" cy="262" rx="230" ry="16" fill="#000" opacity=".5"/>
+      <path d="M40 220c0-30 20-44 60-50l70-60c20-16 40-22 80-22h70c40 0 60 10 84 34l40 44c40 6 60 20 60 54v20H40z" fill="#1d4ed8"/>
+      <path d="M40 220c0-30 20-44 60-50l70-60c20-16 40-22 80-22h70c40 0 60 10 84 34l40 44c40 6 60 20 60 54v4H40z" fill="#2563eb"/>
+      <path d="M190 112c14-12 30-16 60-16h20v62H128zM290 96h36c26 0 40 8 56 26l30 36H290z" fill="#9fd8ff"/>
+      <path d="M200 120l30-18" stroke="#fff" stroke-width="6" opacity=".6" stroke-linecap="round"/>
+      <circle cx="140" cy="240" r="36" fill="#0b0f19"/><circle cx="140" cy="240" r="18" fill="#9aa6c0"/>
+      <circle cx="390" cy="240" r="36" fill="#0b0f19"/><circle cx="390" cy="240" r="18" fill="#9aa6c0"/>
+      <rect x="456" y="186" width="20" height="10" rx="3" fill="#fde68a"/>
+      <g fill="#fff" opacity=".7"><circle cx="90" cy="70" r="18"/><circle cx="130" cy="40" r="10"/><circle cx="440" cy="70" r="22"/><circle cx="480" cy="110" r="12"/><circle cx="60" cy="130" r="8"/></g>
+    </svg>
+  </div>
+</section>
+
+<section id="precos">
+  <div class="w">
+    <h2>Preços</h2>
+    <p class="sub">Valores de exemplo para carro de passeio. No seu site entram os seus.</p>
+    <div class="tab">
+      <div class="it"><h3>Lavagem simples</h3><p>Externa, com secagem e pretinho.</p><b>R$ 40</b></div>
+      <div class="it"><h3>Lavagem completa</h3><p>Por fora e por dentro, com aspiração.</p><b>R$ 70</b></div>
+      <div class="it"><h3>Higienização</h3><p>Bancos, carpete e teto.</p><b>R$ 220</b></div>
+      <div class="it"><h3>Polimento</h3><p>Tira riscos leves e devolve o brilho.</p><b>R$ 350</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="horarios" class="hor">
+  <div class="w">
+    <div><h3>Seg a sáb</h3><p>7h30 às 18h, com hora marcada.</p></div>
+    <div><h3>Leva e traz</h3><p>Buscamos o carro em bairros próximos.</p></div>
+    <div><h3>Onde fica</h3><p>Rua Exemplo, 350, Campo Grande, MS.</p></div>
+  </div>
+</section>
+
+<footer>Brilho Total · (67) 9 0000-0000 · Site de exemplo feito pela Videira Web</footer>
+<a class="flut" href="#" data-demo aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1 1.1-3.9-.3-.4C5.8 20 5.3 18 5.3 16 5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.6 16 26.6z"/></svg></a>
+<script src="demo.js"></script>
+</body>
+</html>

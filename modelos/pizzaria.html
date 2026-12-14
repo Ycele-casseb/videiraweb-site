@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brasa Pantaneira pizzaria</title>
+<meta name="claude:search" content="Modelo de demonstração de site de uma página no estilo colorido, para uma pizzaria fictícia. Mostra cardápio com preços, entrega, horário e botão de pedir pelo WhatsApp. Vermelho forte e amarelo com uma grande pizza desenhada.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{color-scheme:light;--verm:#d62828;--amar:#fcbf49;--esc:#1d1d1d;--creme:#fff6e5}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:#fff;color:var(--esc);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;line-height:1.02}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 max(16px,4vw)}
+header{background:var(--verm);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.logo{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.6rem;text-decoration:none}
+.logo span{color:var(--amar)}
+nav ul{display:flex;gap:24px;list-style:none;font-weight:700}
+nav ul a{text-decoration:none}
+@media(max-width:760px){nav ul{display:none}}
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;background:var(--amar);color:var(--esc);text-decoration:none;font-weight:800;font-size:1.05rem;box-shadow:0 6px 0 #c48a17}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #c48a17}
+.hero{background:var(--verm);color:#fff;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:40px 64px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.4rem);margin-bottom:14px}
+.hero h1 span{color:var(--amar)}
+.hero p{font-size:1.2rem;margin-bottom:28px;max-width:30em}
+.selo{display:inline-block;background:#fff;color:var(--verm);font-weight:800;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.hero svg{width:118%;max-width:none;height:auto;margin-right:-18%}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}.hero svg{width:100%;margin:0}}
+section{padding:72px 0}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:8px}
+.sub{margin-bottom:34px;max-width:34em}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pz{background:var(--creme);border-radius:22px;padding:24px;border:3px solid var(--esc)}
+.pz h3{font-size:1.6rem}
+.pz p{margin:6px 0 14px;color:#5a4a3a}
+.pz b{display:inline-block;background:var(--verm);color:#fff;padding:4px 14px;border-radius:999px;font-size:1.1rem}
+.faixa{background:var(--amar)}
+.faixa .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;text-align:center}
+.faixa h3{font-size:2.2rem;color:var(--verm)}
+.contato{background:var(--esc);color:#fff}
+.contato .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;align-items:center}
+.contato h2{color:var(--amar)}
+footer{background:#111;color:#aaa;text-align:center;padding:24px 16px;font-size:.95rem}
+.flut{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25a244;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.flut svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<div class="vw-bar"><span><b>Modelo de demonstração</b> · Página Única, estilo Colorido · negócio fictício</span><span class="vw-acts"><a href="../modelos.html#comida-caseira">← Ver todos os modelos</a><a class="vw-q" data-modelo="Pizzaria e delivery (Página Única)" href="https://wa.me/5567996226553" target="_blank" rel="noopener">Quero esse modelo</a></span></div>
+
+<header><div class="w"><nav><a class="logo" href="#">Brasa <span>Pantaneira</span></a><ul><li><a href="#cardapio">Cardápio</a></li><li><a href="#entrega">Entrega</a></li><li><a href="#contato">Contato</a></li></ul><a class="btn" href="#" data-demo style="padding:10px 20px;box-shadow:none">Pedir</a></nav></div></header>
+
+<section class="hero" style="padding:0">
+  <div class="w">
+    <div>
+      <span class="selo">Forno a lenha · Campo Grande</span>
+      <h1>Pizza quentinha na sua porta em <span>40 minutos</span></h1>
+      <p>Massa de longa fermentação, borda recheada e sabores da casa. Peça pelo WhatsApp e receba em toda a cidade.</p>
+      <a class="btn" href="#" data-demo>Pedir pelo WhatsApp</a>
+    </div>
+    <svg viewBox="0 0 520 440" role="img" aria-label="Pizza inteira vista de cima">
+      <ellipse cx="270" cy="400" rx="220" ry="24" fill="#a51d1d"/>
+      <circle cx="270" cy="220" r="200" fill="#8a5a2b"/>
+      <circle cx="270" cy="220" r="190" fill="#e8a24a"/>
+      <circle cx="270" cy="220" r="160" fill="#c8361f"/>
+      <path d="M150 150c40-30 120-60 200-20 50 30 70 90 40 150-40 60-160 70-220 20-40-40-50-110-20-150z" fill="#fde7a6"/>
+      <g fill="#b8231c"><circle cx="210" cy="160" r="22"/><circle cx="320" cy="150" r="22"/><circle cx="350" cy="250" r="22"/><circle cx="230" cy="280" r="22"/><circle cx="290" cy="215" r="22"/></g>
+      <g fill="#d9472e"><circle cx="210" cy="160" r="14"/><circle cx="320" cy="150" r="14"/><circle cx="350" cy="250" r="14"/><circle cx="230" cy="280" r="14"/><circle cx="290" cy="215" r="14"/></g>
+      <g fill="#3f7d2a"><path d="M260 120c10-10 26-10 30 0-10 10-24 10-30 0z"/><path d="M180 230c10-10 26-10 30 0-10 10-24 10-30 0z"/><path d="M330 300c10-10 26-10 30 0-10 10-24 10-30 0z"/><path d="M380 190c10-10 26-10 30 0-10 10-24 10-30 0z"/></g>
+      <g fill="#2a2a2a"><circle cx="250" cy="200" r="6"/><circle cx="300" cy="280" r="6"/><circle cx="190" cy="200" r="6"/><circle cx="360" cy="200" r="6"/></g>
+      <path d="M270 220L470 220A200 200 0 0 0 440 115Z" fill="#fcbf49" opacity=".18"/>
+    </svg>
+  </div>
+</section>
+
+<section id="cardapio">
+  <div class="w">
+    <h2>Mais pedidas</h2>
+    <p class="sub">Preços de exemplo para pizza grande (8 fatias). No seu site entra o seu cardápio.</p>
+    <div class="menu">
+      <div class="pz"><h3>Calabresa</h3><p>Calabresa fatiada, cebola roxa e azeitona preta.</p><b>R$ 54</b></div>
+      <div class="pz"><h3>Pantaneira</h3><p>Carne seca desfiada, catupiry e cebola caramelizada.</p><b>R$ 69</b></div>
+      <div class="pz"><h3>Marguerita</h3><p>Muçarela, tomate fresco e manjericão.</p><b>R$ 52</b></div>
+      <div class="pz"><h3>Chocolate com morango</h3><p>A doce da casa, com morango fresco.</p><b>R$ 58</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="entrega" class="faixa">
+  <div class="w">
+    <div><h3>Toda a cidade</h3><p>Entregamos em todos os bairros de Campo Grande.</p></div>
+    <div><h3>Ter a dom</h3><p>Das 18h às 23h30, todos os dias menos segunda.</p></div>
+    <div><h3>Pix e cartão</h3><p>Pague na entrega ou antes, como preferir.</p></div>
+  </div>
+</section>
+
+<section id="contato" class="contato">
+  <div class="w">
+    <div><h2>Bateu a fome?</h2><p>Rua Exemplo, 456, Vila Exemplo, Campo Grande, MS<br>(67) 9 0000-0000</p></div>
+    <div><a class="btn" href="#" data-demo>Fazer meu pedido</a></div>
+  </div>
+</section>
+
+<footer>Brasa Pantaneira · Site de exemplo feito pela Videira Web</footer>
+<a class="flut" href="#" data-demo aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-3.9-.5-5.5-1.5l-.4-.2-4 1 1.1-3.9-.3-.4C5.8 20 5.3 18 5.3 16 5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.6 16 26.6z"/></svg></a>
+<script src="demo.js"></script>
+</body>
+</html>

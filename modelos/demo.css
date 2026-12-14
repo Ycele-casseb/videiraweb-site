@@ -1,0 +1,10 @@
+/* Faixa de demonstração da Videira Web (aparece só nos modelos) */
+.vw-bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:10px max(16px,4vw);background:#1b2e1b;color:#eef6e6;font:500 14px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;position:relative;z-index:50}
+.vw-bar b{color:#fff}
+.vw-acts{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.vw-bar a{color:#cfe8b8;text-decoration:none;font-weight:600}
+.vw-bar a:hover{text-decoration:underline}
+.vw-bar .vw-q{background:#25a244;color:#fff;padding:9px 16px;border-radius:999px}
+.vw-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:min(92vw,440px);background:#1b2e1b;color:#fff;padding:14px 18px;border-radius:12px;font:500 15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:1000;opacity:0;pointer-events:none;transition:opacity .2s}
+.vw-toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.vw-toast{transition:none}}

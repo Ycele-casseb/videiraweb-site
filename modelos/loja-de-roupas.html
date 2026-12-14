@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibe Moda loja</title>
+<meta name="claude:search" content="Modelo de demonstração de catálogo e loja no estilo colorido, para uma loja de roupas fictícia. Tem vitrine de produtos com preços, filtro por categoria e um pedido que soma o total para enviar pelo WhatsApp. Rosa choque, preto e amarelo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{color-scheme:light;--rosa:#ff2e7e;--preto:#141414;--amar:#ffd60a;--claro:#fff0f6}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--preto);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Archivo Black",system-ui,sans-serif;font-weight:400;line-height:1.02}
+a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 max(16px,4vw)}
+header{background:var(--preto);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.logo{font-family:"Archivo Black",sans-serif;font-size:1.5rem;text-decoration:none}
+.logo span{color:var(--rosa)}
+.sac{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:600}
+.sac b{background:var(--rosa);color:#fff;border-radius:999px;min-width:26px;height:26px;display:grid;place-items:center;font-size:.9rem}
+.hero{background:var(--rosa);color:#fff;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:44px}
+.hero h1{font-size:clamp(2.6rem,7.5vw,4.8rem);margin-bottom:14px}
+.hero p{font-size:1.15rem;margin-bottom:24px;max-width:28em}
+.hero svg{width:100%;height:auto}
+@media(max-width:800px){.hero .w{grid-template-columns:1fr}.hero svg{max-width:320px}}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;background:var(--amar);color:var(--preto);text-decoration:none;font-weight:600;border:0;font:600 16px Poppins,sans-serif;cursor:pointer}
+section{padding:56px 0}
+h2{font-size:clamp(1.9rem,5vw,2.8rem);margin-bottom:16px}
+#filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.ft{font:600 15px Poppins,sans-serif;padding:10px 18px;min-height:44px;border-radius:999px;border:2px solid var(--preto);background:#fff;cursor:pointer}
+.ft[aria-pressed=true]{background:var(--preto);color:#fff}
+.loja{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+@media(max-width:900px){.loja{grid-template-columns:1fr}}
+#grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.pd{border:2px solid var(--preto);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pd-img svg{display:block;width:100%;height:150px}
+.pd-txt{padding:14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pd h3{font-size:1.1rem}
+.pd p{font-size:.95rem;color:#555;flex:1}
+.pd-pe{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+.pd-pe b{font-size:1.15rem}
+.add{font:600 14px Poppins,sans-serif;padding:10px 14px;min-height:44px;border-radius:999px;border:0;background:var(--rosa);color:#fff;cursor:pointer}
+.ped{position:sticky;top:16px;background:var(--claro);border-radius:20px;padding:22px}
+.ped h3{font-size:1.4rem;margin-bottom:10px}
+#itens{list-style:none;margin-bottom:14px}
+#itens li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px dashed #f3a8c6}
+.li-d{display:flex;gap:8px;align-items:center;white-space:nowrap}
+.rm{width:32px;height:32px;border-radius:50%;border:2px solid var(--preto);background:#fff;font-weight:700;cursor:pointer}
+.vazio{color:#777}
+.tot{display:flex;justify-content:space-between;font-weight:600;font-size:1.15rem;margin-bottom:14px}
+#enviar{width:100%;background:#25a244;color:#fff}
+.info{background:var(--amar)}
+.info .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.info h3{font-size:1.4rem}
+footer{background:var(--preto);color:#bbb;text-align:center;padding:24px 16px;font-size:.95rem}
+button:focus-visible,a:focus-visible{outline:3px solid var(--amar);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="vw-bar"><span><b>Modelo de demonstração</b> · Catálogo/Loja, estilo Colorido · negócio fictício</span><span class="vw-acts"><a href="../modelos.html#lojinhas">← Ver todos os modelos</a><a class="vw-q" data-modelo="Loja de roupas (Catálogo/Loja)" href="https://wa.me/5567996226553" target="_blank" rel="noopener">Quero esse modelo</a></span></div>
+
+<header><div class="w"><nav><a class="logo" href="#">Vibe<span>Moda</span></a><a class="sac" href="#pedido">Pedido <b id="qtd">0</b></a></nav></div></header>
+
+<section class="hero" style="padding:0">
+  <div class="w">
+    <div>
+      <h1>Coleção de verão chegou</h1>
+      <p>Escolha suas peças, monte o pedido aqui e finalize pelo WhatsApp. Entregamos em Campo Grande e enviamos para todo o Brasil.</p>
+      <a class="btn" href="#catalogo">Ver a coleção</a>
+    </div>
+    <svg viewBox="0 0 320 280" role="img" aria-label="Arara com roupas">
+      <rect x="20" y="30" width="280" height="10" rx="5" fill="#141414"/>
+      <rect x="30" y="40" width="8" height="230" fill="#141414"/><rect x="282" y="40" width="8" height="230" fill="#141414"/>
+      <g transform="translate(40 40)"><path d="M30 0v14" stroke="#141414" stroke-width="4"/><path d="M14 18l-14 10 8 16 8-6v80h48V38l8 6 8-16-14-10c-2 6-12 10-24 10S16 24 14 18z" fill="#ffd60a"/></g>
+      <g transform="translate(120 40)"><path d="M36 0v14" stroke="#141414" stroke-width="4"/><path d="M24 16h24l-2 22 26 120H0l26-120z" fill="#fff"/><path d="M22 40h28" stroke="#ff2e7e" stroke-width="5"/></g>
+      <g transform="translate(206 40)"><path d="M30 0v14" stroke="#141414" stroke-width="4"/><path d="M14 18l-14 10 8 16 8-6v80h48V38l8 6 8-16-14-10c-2 6-12 10-24 10S16 24 14 18z" fill="#141414"/><circle cx="30" cy="70" r="12" fill="#ffd60a"/></g>
+    </svg>
+  </div>
+</section>
+
+<section id="catalogo">
+  <div class="w">
+    <h2>Catálogo</h2>
+    <div id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+    <div class="loja">
+      <div id="grade"></div>
+      <aside class="ped" id="pedido">
+        <h3>Seu pedido</h3>
+        <ul id="itens"></ul>
+        <div class="tot"><span>Total</span><span id="total">R$ 0,00</span></div>
+        <button type="button" class="btn" id="enviar">Enviar pedido pelo WhatsApp</button>
+      </aside>
+    </div>
+    <p style="margin-top:18px;color:#666;font-size:.95rem">Produtos e preços de exemplo. No seu site entram as suas fotos e preços, e você aprende a atualizar.</p>
+  </div>
+</section>
+
+<section class="info">
+  <div class="w">
+    <div><h3>Troca fácil</h3><p>Primeira troca sem custo em até 7 dias.</p></div>
+    <div><h3>Pix ou cartão</h3><p>Parcelamento combinado no WhatsApp.</p></div>
+    <div><h3>Retirada</h3><p>Rua Exemplo, 77, Centro, Campo Grande, MS.</p></div>
+  </div>
+</section>
+
+<footer>Vibe Moda · Site de exemplo feito pela Videira Web</footer>
+<script src="demo.js"></script>
+<script>
+window.LOJA = { produtos: [
+  { n: "Camiseta básica", cat: "Blusas", preco: 49.9, tipo: "camiseta", c1: "#ffd60a", c2: "#141414", fundo: "#fff0f6", d: "Algodão, P ao GG." },
+  { n: "Cropped canelado", cat: "Blusas", preco: 59.9, tipo: "camiseta", c1: "#ff2e7e", c2: "#fff", fundo: "#fff8cc", d: "Várias cores." },
+  { n: "Vestido midi", cat: "Vestidos", preco: 139.9, tipo: "vestido", c1: "#ff2e7e", c2: "#ffd60a", fundo: "#fff0f6", d: "Viscose leve." },
+  { n: "Vestido curto", cat: "Vestidos", preco: 119.9, tipo: "vestido", c1: "#141414", c2: "#ff2e7e", fundo: "#fff8cc", d: "Com bolso." },
+  { n: "Calça pantalona", cat: "Calças", preco: 129.9, tipo: "calca", c1: "#2b2bd9", c2: "#ffd60a", fundo: "#fff0f6", d: "Cintura alta." },
+  { n: "Boné aba curva", cat: "Acessórios", preco: 59.9, tipo: "bone", c1: "#141414", c2: "#ff2e7e", fundo: "#fff8cc", d: "Ajuste atrás." }
+]};
+</script>
+<script src="loja.js"></script>
+</body>
+</html>

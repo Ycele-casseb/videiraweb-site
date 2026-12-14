@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Guavira decoração</title>
+<meta name="claude:search" content="Modelo de demonstração de catálogo e loja no estilo minimalista, para uma loja fictícia de decoração e presentes. Tem vitrine de produtos com preços, filtro por categoria e um pedido que soma o total para enviar pelo WhatsApp. Branco, preto e roxo guavira.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+<style>
+:root{color-scheme:light;--tinta:#151515;--cinza:#6e6e6e;--linha:#e7e5e2;--guav:#5e2b5c;--fundo:#f7f6f4}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--tinta);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 max(16px,4vw)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--linha)}
+.logo{font-weight:800;font-size:1.25rem;text-decoration:none}
+.logo span{color:var(--guav)}
+.sac{text-decoration:none;font-weight:600}
+.sac b{color:var(--guav)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;padding:48px 0}
+.hero h1{font-size:clamp(2.5rem,6.5vw,4.4rem);margin-bottom:16px}
+.hero p{color:var(--cinza);font-size:1.1rem;margin-bottom:26px;max-width:28em}
+.hero svg{width:100%;height:auto;background:var(--fundo)}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.btn{display:inline-block;padding:14px 26px;background:var(--tinta);color:#fff;text-decoration:none;border:0;font:600 16px Manrope,sans-serif;cursor:pointer}
+section{padding:48px 0;border-top:1px solid var(--linha)}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:16px}
+#filtros{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:24px}
+.ft{font:600 15px Manrope,sans-serif;padding:10px 0;min-height:44px;border:0;border-bottom:2px solid transparent;background:none;color:var(--cinza);cursor:pointer}
+.ft[aria-pressed=true]{color:var(--tinta);border-color:var(--guav)}
+.loja{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+@media(max-width:900px){.loja{grid-template-columns:1fr}}
+#grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:28px 20px}
+.pd{display:flex;flex-direction:column}
+.pd-img svg{display:block;width:100%;height:190px}
+.pd-txt{padding-top:12px;display:flex;flex-direction:column;gap:2px;flex:1}
+.pd h3{font-size:1.05rem;font-weight:600;letter-spacing:0}
+.pd p{font-size:.95rem;color:var(--cinza);flex:1}
+.pd-pe{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px}
+.add{font:600 14px Manrope,sans-serif;padding:10px 14px;min-height:44px;border:1.5px solid var(--tinta);background:#fff;cursor:pointer}
+.add:hover{background:var(--tinta);color:#fff}
+.ped{position:sticky;top:16px;border:1px solid var(--linha);padding:22px}
+.ped h3{font-size:1.2rem;margin-bottom:10px}
+#itens{list-style:none;margin-bottom:14px}
+#itens li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--linha)}
+.li-d{display:flex;gap:8px;align-items:center;white-space:nowrap}
+.rm{width:32px;height:32px;border:1px solid var(--linha);background:#fff;cursor:pointer}
+.vazio{color:var(--cinza)}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:1.1rem;margin-bottom:14px}
+#enviar{width:100%;background:var(--guav)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.info p{color:var(--cinza)}
+footer{border-top:1px solid var(--linha);padding:24px 0;color:var(--cinza);font-size:.95rem}
+button:focus-visible,a:focus-visible{outline:3px solid var(--guav);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="vw-bar"><span><b>Modelo de demonstração</b> · Catálogo/Loja, estilo Minimalista · negócio fictício</span><span class="vw-acts"><a href="../modelos.html#lojinhas">← Ver todos os modelos</a><a class="vw-q" data-modelo="Decoração, presentes e artesanato (Catálogo/Loja)" href="https://wa.me/5567996226553" target="_blank" rel="noopener">Quero esse modelo</a></span></div>
+
+<div class="w">
+<header><nav><a class="logo" href="#">Casa <span>Guavira</span></a><a class="sac" href="#pedido">Pedido (<b id="qtd">0</b>)</a></nav></header>
+
+<div class="hero">
+  <div>
+    <h1>Peças para deixar a casa com a sua cara</h1>
+    <p>Decoração, presentes e artesanato em pequenas quantidades. Escolha, monte o pedido e finalize pelo WhatsApp.</p>
+    <a class="btn" href="#catalogo">Ver produtos</a>
+  </div>
+  <svg viewBox="0 0 360 300" role="img" aria-label="Prateleira com vaso, vela e quadro">
+    <rect x="30" y="220" width="300" height="10" fill="#151515"/>
+    <path d="M90 150c-14-34-34-50-52-52 4 24 20 44 52 52zM90 150c10-38 30-58 52-60 0 24-18 48-52 60zM90 150V100" fill="#7a8f6a" stroke="#7a8f6a" stroke-width="4"/>
+    <path d="M62 150h56l-8 70H70z" fill="#5e2b5c"/>
+    <rect x="150" y="170" width="50" height="50" rx="8" fill="#e7e5e2"/><path d="M175 170c-8-10 0-20 0-26 8 8 10 18 0 26z" fill="#f4a300"/>
+    <rect x="226" y="90" width="90" height="130" fill="#151515"/><rect x="234" y="98" width="74" height="114" fill="#fff"/><path d="M234 212l26-40 18 22 14-14 16 32z" fill="#5e2b5c"/><circle cx="290" cy="120" r="8" fill="#5e2b5c"/>
+  </svg>
+</div>
+
+<section id="catalogo">
+  <h2>Produtos</h2>
+  <div id="filtros" role="group" aria-label="Filtrar por categoria"></div>
+  <div class="loja">
+    <div id="grade"></div>
+    <aside class="ped" id="pedido">
+      <h3>Seu pedido</h3>
+      <ul id="itens"></ul>
+      <div class="tot"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <button type="button" class="btn" id="enviar">Enviar pelo WhatsApp</button>
+    </aside>
+  </div>
+  <p style="margin-top:18px;color:var(--cinza);font-size:.95rem">Produtos e preços de exemplo.</p>
+</section>
+
+<section class="info">
+  <div><h3>Envio para todo o Brasil</h3><p>Frete calculado no WhatsApp.</p></div>
+  <div><h3>Embrulho para presente</h3><p>Sem custo, é só pedir.</p></div>
+  <div><h3>Retirada</h3><p>Rua Exemplo, 40, Campo Grande, MS.</p></div>
+</section>
+
+<footer>Casa Guavira · Site de exemplo feito pela Videira Web</footer>
+</div>
+<script src="demo.js"></script>
+<script>
+window.LOJA = { produtos: [
+  { n: "Vaso de cerâmica", cat: "Decoração", preco: 89, tipo: "vaso", c1: "#5e2b5c", c2: "#7a8f6a", fundo: "#f7f6f4", d: "Com planta artificial." },
+  { n: "Quadro decorativo", cat: "Decoração", preco: 120, tipo: "quadro", c1: "#151515", c2: "#5e2b5c", fundo: "#f7f6f4", d: "30 × 40 cm, com moldura." },
+  { n: "Vela aromática", cat: "Presentes", preco: 49, tipo: "vela", c1: "#e7e5e2", c2: "#5e2b5c", fundo: "#f7f6f4", d: "Pote de vidro, 200 g." },
+  { n: "Almofada de linho", cat: "Casa", preco: 69, tipo: "almofada", c1: "#d9cfc4", c2: "#5e2b5c", fundo: "#f7f6f4", d: "45 × 45 cm, com enchimento." },
+  { n: "Placa de parede", cat: "Decoração", preco: 59, tipo: "quadro", c1: "#5e2b5c", c2: "#d9cfc4", fundo: "#f7f6f4", d: "MDF, frase personalizada." },
+  { n: "Kit vela e vaso", cat: "Presentes", preco: 125, tipo: "vaso", c1: "#d9cfc4", c2: "#5e2b5c", fundo: "#f7f6f4", d: "Pronto para presente." }
+]};
+</script>
+<script src="loja.js"></script>
+</body>
+</html>
